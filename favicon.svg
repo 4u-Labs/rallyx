@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" rx="10" fill="#d89c5c"/>
+  <rect x="0" y="0" width="64" height="12" fill="#28a800"/>
+  <rect x="0" y="10" width="64" height="2" fill="#a84800"/>
+  <rect x="0" y="52" width="64" height="12" fill="#28a800"/>
+  <rect x="0" y="52" width="64" height="2" fill="#a84800"/>
+  <!-- Blue Car -->
+  <rect x="14" y="20" width="8" height="4" fill="#000"/>
+  <rect x="30" y="20" width="8" height="4" fill="#000"/>
+  <rect x="14" y="40" width="8" height="4" fill="#000"/>
+  <rect x="30" y="40" width="8" height="4" fill="#000"/>
+  <rect x="12" y="24" width="28" height="16" fill="#2060ff"/>
+  <rect x="38" y="28" width="4" height="8" fill="#2060ff"/>
+  <rect x="20" y="29" width="12" height="6" fill="#ffff90"/>
+  <!-- Yellow Flag -->
+  <rect x="48" y="20" width="3" height="22" fill="#ffff00"/>
+  <polygon points="51,20 61,25 51,30" fill="#ffff00"/>
+</svg>
